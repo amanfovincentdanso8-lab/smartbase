@@ -1,0 +1,6 @@
+services:
+    - type: web
+    name: smartbase
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn web:app
